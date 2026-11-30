@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,60:5c0011,100:c4002b&height=170&section=header&text=Arun%20Saha&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=developer%20%C2%B7%20open%20source%20%C2%B7%20AI-assisted%20math&descAlignY=60&descSize=16" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E6283C&center=true&vCenter=true&width=640&lines=I+build+MERN+apps+and+ship+them+on+AWS;Turning+ideas+into+fun+practical+projects;Hunting+bugs+in+open+source;Using+AI+on+open+math+problems%2C+checking+every+step" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E6283C&center=true&vCenter=true&width=640&lines=Developer+into+cloud+%2B+system+design;Turning+ideas+into+fun+practical+projects;Smart-home+hacks+%26+open-source+bug+hunting;AI-assisted+math+proofs%2C+every+step+checked" alt="typing intro"/>
 </p>
 
 <p align="center">
