@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,60:5c0011,100:c4002b&height=170&section=header&text=Arun%20Saha&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=developer%20%C2%B7%20math%20researcher%20%C2%B7%20modder&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,60:5c0011,100:c4002b&height=170&section=header&text=Arun%20Saha&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=developer%20%C2%B7%20open%20source%20%C2%B7%20AI-assisted%20math&descAlignY=60&descSize=16" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E6283C&center=true&vCenter=true&width=640&lines=I+build+MERN+apps+and+ship+them+on+AWS;Proving+published+graph-theory+conjectures;RPA+developer+by+day;Modding+Skyrim+%26+Kenshi%2C+sculpting+in+Blender" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E6283C&center=true&vCenter=true&width=640&lines=I+build+MERN+apps+and+ship+them+on+AWS;Turning+ideas+into+fun+practical+projects;Hunting+bugs+in+open+source;Using+AI+on+open+math+problems%2C+checking+every+step" alt="typing intro"/>
 </p>
 
 <p align="center">
@@ -11,12 +11,15 @@
 
 ## What I do
 
-- **Web:** MERN apps deployed on AWS, plus small serverless tools on Cloudflare Workers
-- **Day job:** RPA developer (automation)
-- **Research:** proofs of open conjectures in graph theory and combinatorics, each with a paper and verification code
+- **Web:** MERN apps and APIs, deployed on AWS, plus small serverless tools on Cloudflare Workers
+- **Smart home:** hacking my own appliances through their cloud APIs
+- **Open source:** finding real bugs in big Python/C++ libraries and sending fixes
+- **Math:** AI-assisted proofs of open conjectures, each checked with verification code before release
 - **Learning:** Java, DSA every day, some C++
 
 ## Research
+
+<sub>AI-assisted. I pick the problems, check each result with verification code, and only release what holds up.</sub>
 
 | Result | Links |
 |---|---|
@@ -28,16 +31,23 @@
 
 ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
+## Open source
+
+| Project | Bug | Status |
+|---|---|---|
+| SciPy | `invweibull` returns negative mean/variance when the moment doesn't exist | [PR #26902](https://github.com/scipy/scipy/pull/26902) · in review |
+| Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · in review |
+
 ## Projects
 
-- **[StoryVerse](https://github.com/arunsahabytes/StoryVerse)**: collaborative storytelling platform (MERN)
 - **[washer](https://github.com/arunsahabytes/washer)**: phone app for a Samsung washer with live 3D status and push alerts (Cloudflare Worker + SmartThings API)
+- **[StoryVerse](https://github.com/arunsahabytes/StoryVerse)**: collaborative storytelling platform (MERN)
 - **[sleep-cycle-app](https://github.com/arunsahabytes/sleep-cycle-app)**: sleep planner built on 90-minute cycles
 
 ## Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,aws,cloudflare,java,cpp,python,git,blender&theme=dark" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,aws,cloudflare,java,cpp,python,git&theme=dark" alt="stack"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4002b,40:5c0011,100:0d0d0d&height=90&section=footer" width="100%"/>
