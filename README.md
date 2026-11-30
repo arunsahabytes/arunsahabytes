@@ -4,6 +4,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E6283C&center=true&vCenter=true&width=640&lines=I+build+MERN+apps+and+ship+them+on+AWS;Proving+published+graph-theory+conjectures;RPA+developer+by+day;Modding+Skyrim+%26+Kenshi%2C+sculpting+in+Blender" alt="typing intro"/>
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/YzV2ULC3LkpmhdGjXX/giphy.gif" width="170" alt="Pochita vibing"/><br/>
+  <sub>Pochita pixel art by <a href="https://giphy.com/llla_luna">llla_luna</a></sub>
+</p>
+
 ## What I do
 
 - **Web:** MERN apps deployed on AWS, plus small serverless tools on Cloudflare Workers
