@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/YzV2ULC3LkpmhdGjXX/giphy.gif" width="170" alt="Pochita vibing"/><br/>
+  <img src="https://i.giphy.com/YzV2ULC3LkpmhdGjXX.gif" width="170" alt="Pochita vibing"/><br/>
   <sub>Pochita pixel art by <a href="https://giphy.com/llla_luna">llla_luna</a></sub>
 </p>
 
