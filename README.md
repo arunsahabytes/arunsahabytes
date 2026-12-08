@@ -35,6 +35,7 @@ ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
 | Project | Bug | Status |
 |---|---|---|
+| tibs (bitstring's Rust core) | f16/bf16 packing rounded some values twice, giving the wrong neighbour | [PR #22](https://github.com/scott-griffiths/tibs/pull/22) · merged ✅ |
 | SciPy | `invweibull` returns negative mean/variance when the moment doesn't exist | [PR #26902](https://github.com/scipy/scipy/pull/26902) · in review |
 | Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · in review |
 
