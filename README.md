@@ -36,8 +36,16 @@ ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 | Project | Bug | Status |
 |---|---|---|
 | tibs (bitstring's Rust core) | f16/bf16 packing rounded some values twice, giving the wrong neighbour | [PR #22](https://github.com/scott-griffiths/tibs/pull/22) · merged ✅ |
-| SciPy | `invweibull` returns negative mean/variance when the moment doesn't exist | [PR #26902](https://github.com/scipy/scipy/pull/26902) · in review |
-| Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · in review |
+| pandas | `pd.cut` drops the min/max value when the bin edge adjustment rounds it away | [PR #72450](https://github.com/pandas-dev/pandas/pull/72450) · open |
+| Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · open |
+| SciPy | `invweibull` returns negative mean/variance when the moment doesn't exist | [PR #26902](https://github.com/scipy/scipy/pull/26902) · open |
+| ijson | C backend gives an array under a top-level `""` key the wrong prefix, so `items()` silently returns the wrong items | [PR #219](https://github.com/ICRAR/ijson/pull/219) · in review |
+| fastjsonschema | Draft 04 schemas with `additionalItems: true` fail to compile | [PR #255](https://github.com/horejsek/python-fastjsonschema/pull/255) · open |
+| XlsxWriter | Newer Excel 365 functions (REGEXTEST, TRIMRANGE, …) are saved without the `_xlfn.` prefix, so Excel shows `#NAME?` | [PR #1241](https://github.com/jmcnamara/XlsxWriter/pull/1241) · open |
+| fastparquet | Hive partition values containing `/` or `=` are silently cut or broken on read | [PR #1008](https://github.com/dask/fastparquet/pull/1008) · open |
+| whenever | Rust `total()` and `TimeDelta / TimeDelta` round twice, off by one unit past ~104 days | [PR #474](https://github.com/ariebovenberg/whenever/pull/474) · open |
+| pdfplumber | `crop()` leaves curve edges unclipped, so tables on a cropped page get ghost columns | [PR #1450](https://github.com/jsvine/pdfplumber/pull/1450) · open |
+| fpdf2 | `write_html` crashes on a two-row `<thead>` with `<th rowspan="2">` | [PR #2252](https://github.com/py-pdf/fpdf2/pull/2252) · in review |
 
 ## Projects
 
