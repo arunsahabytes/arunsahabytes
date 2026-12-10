@@ -37,8 +37,8 @@ ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 |---|---|---|
 | tibs (bitstring's Rust core) | f16/bf16 packing rounded some values twice, giving the wrong neighbour | [PR #22](https://github.com/scott-griffiths/tibs/pull/22) · merged ✅ |
 | ijson | C backend gives an array under a top-level `""` key the wrong prefix, so `items()` silently returns the wrong items | [PR #219](https://github.com/ICRAR/ijson/pull/219) · merged ✅ |
+| openpyxl | Sheet names with an apostrophe (`Bob's Sheet`) get their quotes doubled again, so chart references point to a sheet that doesn't exist | [MR !477](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/477) · merged ✅ |
 | openpyxl | `insert_rows`, `insert_cols`, `delete_rows` and `delete_cols` with `amount=0` silently wipe every cell from that point on | [MR !476](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/476) · in review |
-| openpyxl | Sheet names with an apostrophe (`Bob's Sheet`) get their quotes doubled again, so chart references point to a sheet that doesn't exist | [MR !477](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/477) · in review |
 | fpdf2 | `write_html` crashes on a two-row `<thead>` with `<th rowspan="2">` | [PR #2252](https://github.com/py-pdf/fpdf2/pull/2252) · in review |
 | pandas | `pd.cut` drops the min/max value when the bin edge adjustment rounds it away | [PR #72450](https://github.com/pandas-dev/pandas/pull/72450) · open |
 | Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · open |
