@@ -42,7 +42,7 @@ ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 | whenever | Rust `total()` and `TimeDelta / TimeDelta` round twice, off by one unit past ~104 days | [PR #474](https://github.com/ariebovenberg/whenever/pull/474) · merged ✅ |
 | fastjsonschema | Draft 04 schemas with `additionalItems: true` fail to compile | [PR #255](https://github.com/horejsek/python-fastjsonschema/pull/255) · merged ✅ |
 | pandas | `pd.cut` drops the min/max value when the bin edge adjustment rounds it away | [PR #72450](https://github.com/pandas-dev/pandas/pull/72450) · merged ✅ |
-| fpdf2 | `write_html` crashes on a two-row `<thead>` with `<th rowspan="2">` | [PR #2252](https://github.com/py-pdf/fpdf2/pull/2252) · in review |
+| fpdf2 | `write_html` crashes on a two-row `<thead>` with `<th rowspan="2">` | [PR #2252](https://github.com/py-pdf/fpdf2/pull/2252) · merged ✅ |
 | Apache Arrow | `split_pattern_regex` hangs on zero-width regex patterns | [PR #55843](https://github.com/apache/arrow/pull/55843) · open |
 | SciPy | `invweibull` returns negative mean/variance when the moment doesn't exist | [PR #26902](https://github.com/scipy/scipy/pull/26902) · open |
 | fastparquet | Hive partition values containing `/` or `=` are silently cut or broken on read | [PR #1008](https://github.com/dask/fastparquet/pull/1008) · open |
