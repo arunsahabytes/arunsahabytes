@@ -39,6 +39,7 @@ ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 | ijson | C backend gives an array under a top-level `""` key the wrong prefix, so `items()` silently returns the wrong items | [PR #219](https://github.com/ICRAR/ijson/pull/219) · merged ✅ |
 | openpyxl | Sheet names with an apostrophe (`Bob's Sheet`) get their quotes doubled again, so chart references point to a sheet that doesn't exist | [MR !477](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/477) · merged ✅ |
 | openpyxl | `insert_rows`, `insert_cols`, `delete_rows` and `delete_cols` with `amount=0` silently wipe every cell from that point on | [MR !476](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/476) · merged ✅ |
+| openpyxl | Saving a workbook with a chart sheet attaches names and print areas to the wrong sheet, so formulas can turn into `#NAME?` | [MR !478](https://foss.heptapod.net/openpyxl/openpyxl/-/merge_requests/478) · merged ✅ |
 | whenever | Rust `total()` and `TimeDelta / TimeDelta` round twice, off by one unit past ~104 days | [PR #474](https://github.com/ariebovenberg/whenever/pull/474) · merged ✅ |
 | fastjsonschema | Draft 04 schemas with `additionalItems: true` fail to compile | [PR #255](https://github.com/horejsek/python-fastjsonschema/pull/255) · merged ✅ |
 | pandas | `pd.cut` drops the min/max value when the bin edge adjustment rounds it away | [PR #72450](https://github.com/pandas-dev/pandas/pull/72450) · merged ✅ |
